@@ -1,0 +1,6 @@
+<view class="doodle-progress">
+  <view class="doodle-progress__bar">
+    <view class="doodle-progress__fill" style="width: {{percent}}%"></view>
+  </view>
+  <text class="doodle-progress__text">{{current}}/{{total}}</text>
+</view>

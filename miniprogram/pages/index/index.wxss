@@ -1,0 +1,39 @@
+.home-container {
+  text-align: center;
+  padding: 60rpx 40rpx;
+  position: relative;
+}
+.logo-area { margin-bottom: 20rpx; }
+.logo-main {
+  font-size: 140rpx;
+  font-weight: 900;
+  color: var(--ink);
+  letter-spacing: 8rpx;
+  text-shadow: 4rpx 4rpx 0 var(--accent3);
+}
+.logo-subtitle {
+  display: block;
+  font-size: 24rpx;
+  color: var(--text-light);
+  margin-top: 8rpx;
+  letter-spacing: 2rpx;
+}
+.logo-subtitle-cn {
+  display: block;
+  font-size: 28rpx;
+  color: var(--accent1);
+  margin-top: 8rpx;
+  font-weight: 700;
+}
+.start-btn-wrapper { margin: 80rpx auto; }
+.stats-area { margin-top: 60rpx; }
+.stats-text { font-size: 24rpx; color: var(--text-light); }
+.deco {
+  position: absolute;
+  font-size: 40rpx;
+  opacity: 0.3;
+  animation: doodle-shake 4s ease-in-out infinite;
+}
+.deco-1 { top: 10%; left: 10%; color: var(--accent2); }
+.deco-2 { top: 20%; right: 15%; color: var(--accent1); }
+.deco-3 { bottom: 20%; left: 20%; color: var(--accent5); }

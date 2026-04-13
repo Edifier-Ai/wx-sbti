@@ -1,0 +1,4 @@
+{
+  "usingComponents": { "doodle-card": "/components/doodle-card/doodle-card", "doodle-button": "/components/doodle-button/doodle-button" },
+  "navigationBarTitleText": "测试详情"
+}

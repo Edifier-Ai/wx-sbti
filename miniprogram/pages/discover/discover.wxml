@@ -1,0 +1,34 @@
+<view class="page-container">
+  <view class="tab-bar">
+    <view class="tab-item {{activeTab === 0 ? 'active' : ''}}" bindtap="switchTab" data-tab="0">人格图鉴</view>
+    <view class="tab-item {{activeTab === 1 ? 'active' : ''}}" bindtap="switchTab" data-tab="1">排行榜</view>
+  </view>
+  <view wx:if="{{activeTab === 0}}" class="gallery-grid">
+    <view class="gallery-card doodle-border" wx:for="{{personalityList}}" wx:key="key" bindtap="goPersonalityDetail" data-key="{{item.key}}">
+      <text class="gallery-name">{{item.name}}</text>
+      <text class="gallery-key">{{item.key}}</text>
+      <text class="gallery-count" wx:if="{{item.count !== undefined}}">{{item.count}}人已测出 ({{item.percentage}}%)</text>
+      <text class="gallery-count" wx:else>等你来测</text>
+    </view>
+  </view>
+  <view wx:if="{{activeTab === 1}}" class="ranking-list">
+    <view class="ranking-filter">
+      <view class="filter-item {{rankPeriod === 'week' ? 'active' : ''}}" bindtap="changePeriod" data-period="week">本周</view>
+      <view class="filter-item {{rankPeriod === 'month' ? 'active' : ''}}" bindtap="changePeriod" data-period="month">本月</view>
+      <view class="filter-item {{rankPeriod === 'all' ? 'active' : ''}}" bindtap="changePeriod" data-period="all">全部</view>
+    </view>
+    <view class="ranking-item doodle-border" wx:for="{{rankingList}}" wx:key="key">
+      <view class="ranking-rank {{index < 3 ? 'top-' + (index + 1) : ''}}">
+        <text wx:if="{{index < 3}}">{{['🥇','🥈','🥉'][index]}}</text>
+        <text wx:else>#{{index + 1}}</text>
+      </view>
+      <view class="ranking-info">
+        <text class="ranking-name">{{item.name}}</text>
+        <text class="ranking-detail">{{item.count}} 次 ({{item.percentage}}%)</text>
+      </view>
+    </view>
+    <view class="empty-state" wx:if="{{rankingList.length === 0}}">
+      <text>还没有人参与，来做第一个吧～</text>
+    </view>
+  </view>
+</view>

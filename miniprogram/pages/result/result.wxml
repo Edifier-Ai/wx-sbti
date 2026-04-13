@@ -1,0 +1,31 @@
+<view class="page-container center-flex">
+  <view class="result-container">
+    <view class="personality-reveal center-flex">
+      <view>
+        <text class="personality-name doodle-shake">{{result.personalityName}}</text>
+        <text class="personality-key">{{result.personalityKey}}</text>
+      </view>
+    </view>
+    <doodle-card title="{{result.personalityName}} 是这样的">
+      <text class="personality-desc">{{result.personalityDesc}}</text>
+    </doodle-card>
+    <doodle-card title="你的15维人格向量">
+      <view class="dimension-grid">
+        <view class="dimension-item" wx:for="{{dimensionLabels}}" wx:key="index">
+          <text class="dimension-label">{{item}}</text>
+          <text class="dimension-value {{getLevelClass(result.dimensionVector[index])}}">{{getLevelLabel(result.dimensionVector[index])}}</text>
+        </view>
+      </view>
+    </doodle-card>
+    <view class="radar-section center-flex">
+      <radar-chart values="{{result.dimensionVector}}" />
+    </view>
+    <view class="action-area">
+      <doodle-button variant="primary" bind:tap="retakeQuiz">重新测一次</doodle-button>
+      <doodle-button variant="secondary" bind:tap="generateShare">生成分享卡片</doodle-button>
+      <doodle-button variant="outline" bind:tap="goDiscover">看看别人</doodle-button>
+    </view>
+    <text class="test-count" wx:if="{{testCount > 1}}">这是你的第 {{testCount}} 次测试</text>
+  </view>
+</view>
+<canvas type="2d" id="shareCanvas" style="position:fixed;left:-9999px;top:-9999px;width:750px;height:1200px;"></canvas>

@@ -1,0 +1,20 @@
+.tab-bar { display: flex; border-bottom: 3px solid var(--ink); margin-bottom: 30rpx; }
+.tab-item { flex: 1; text-align: center; padding: 20rpx; font-size: 30rpx; font-weight: 600; color: var(--text-light); }
+.tab-item.active { color: var(--accent1); border-bottom: 4px solid var(--accent1); margin-bottom: -3px; }
+.gallery-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20rpx; }
+.gallery-card { background: #fff; padding: 30rpx 20rpx; text-align: center; min-height: 200rpx; display: flex; flex-direction: column; justify-content: center; gap: 8rpx; }
+.gallery-name { font-size: 40rpx; font-weight: 900; color: var(--ink); }
+.gallery-key { font-size: 22rpx; color: var(--text-light); letter-spacing: 2rpx; }
+.gallery-count { font-size: 22rpx; color: var(--accent2); margin-top: 8rpx; }
+.ranking-item { background: #fff; padding: 24rpx; display: flex; align-items: center; gap: 20rpx; margin-bottom: 16rpx; }
+.ranking-rank { font-size: 28rpx; font-weight: 900; color: var(--text-light); min-width: 60rpx; text-align: center; }
+.ranking-rank.top-1 { color: #FFD700; }
+.ranking-rank.top-2 { color: #C0C0C0; }
+.ranking-rank.top-3 { color: #CD7F32; }
+.ranking-info { flex: 1; }
+.ranking-name { display: block; font-size: 32rpx; font-weight: 700; color: var(--ink); }
+.ranking-detail { display: block; font-size: 24rpx; color: var(--text-light); margin-top: 4rpx; }
+.ranking-filter { display: flex; justify-content: center; gap: 16rpx; margin-bottom: 24rpx; }
+.filter-item { padding: 8rpx 24rpx; border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px; font-size: 24rpx; font-weight: 600; color: var(--text-light); border: 2px solid var(--text-light); }
+.filter-item.active { color: var(--accent1); border-color: var(--accent1); background: rgba(255, 107, 107, 0.1); }
+.empty-state { text-align: center; padding: 80rpx; color: var(--text-light); }

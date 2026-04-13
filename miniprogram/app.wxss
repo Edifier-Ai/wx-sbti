@@ -1,0 +1,59 @@
+page {
+  --bg: #FFFDF5;
+  --ink: #1A1A2E;
+  --accent1: #FF6B6B;
+  --accent2: #4ECDC4;
+  --accent3: #FFE66D;
+  --accent4: #95E1D3;
+  --accent5: #F38181;
+  --text: #2D2D2D;
+  --text-light: #888888;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.doodle-border {
+  border: 3px solid var(--ink);
+  border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+}
+
+.doodle-border-thick {
+  border: 4px solid var(--ink);
+  border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+}
+
+@keyframes doodle-shake {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(-0.5deg); }
+  75% { transform: rotate(0.5deg); }
+}
+
+.doodle-shake {
+  animation: doodle-shake 3s ease-in-out infinite;
+}
+
+.page-container {
+  padding: 30rpx;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.center-flex {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.doodle-title {
+  font-size: 80rpx;
+  font-weight: 900;
+  color: var(--ink);
+  letter-spacing: 4rpx;
+}
+
+.doodle-subtitle {
+  font-size: 28rpx;
+  color: var(--text-light);
+  margin-top: 10rpx;
+}

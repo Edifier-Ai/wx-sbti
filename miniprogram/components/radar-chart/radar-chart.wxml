@@ -1,0 +1,1 @@
+<canvas type="2d" id="radarCanvas" class="radar-canvas" style="width: {{canvasWidth}}px; height: {{canvasHeight}}px;"></canvas>

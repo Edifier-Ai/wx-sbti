@@ -1,0 +1,20 @@
+.doodle-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24rpx 48rpx;
+  font-size: 32rpx;
+  font-weight: 700;
+  border: 3px solid var(--ink);
+  border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+  transition: all 0.15s ease;
+  animation: doodle-shake 3s ease-in-out infinite;
+}
+.doodle-button:active {
+  transform: scale(0.95);
+  border-width: 5px;
+}
+.primary { background-color: var(--accent1); color: #fff; }
+.secondary { background-color: var(--accent3); color: var(--ink); }
+.outline { background-color: transparent; color: var(--ink); }
+.large { padding: 32rpx 64rpx; font-size: 40rpx; }

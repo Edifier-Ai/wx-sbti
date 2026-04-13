@@ -1,0 +1,17 @@
+.user-header { padding: 40rpx 0; flex-direction: column; gap: 20rpx; }
+.avatar { width: 120rpx; height: 120rpx; border-radius: 50%; border: 4px solid var(--accent3); }
+.login-btn { background: var(--accent3); border: 3px solid var(--ink); padding: 20rpx 40rpx; font-size: 30rpx; font-weight: 600; }
+.user-info { text-align: center; }
+.nickname { display: block; font-size: 36rpx; font-weight: 700; color: var(--ink); }
+.user-desc { display: block; font-size: 24rpx; color: var(--text-light); margin-top: 8rpx; }
+.stats-cards { display: flex; gap: 20rpx; margin: 20rpx 0; }
+.stats-card { flex: 1; background: #fff; padding: 24rpx; text-align: center; }
+.stats-number { display: block; font-size: 40rpx; font-weight: 900; color: var(--accent1); }
+.stats-label { display: block; font-size: 22rpx; color: var(--text-light); margin-top: 4rpx; }
+.section-header { display: flex; justify-content: space-between; align-items: center; margin: 30rpx 0 16rpx; }
+.section-title { font-size: 32rpx; font-weight: 700; color: var(--ink); }
+.section-more { font-size: 24rpx; color: var(--text-light); }
+.history-item { background: #fff; padding: 24rpx; display: flex; justify-content: space-between; margin-bottom: 12rpx; }
+.history-date { font-size: 26rpx; color: var(--text-light); }
+.history-result { font-size: 28rpx; font-weight: 700; color: var(--accent1); }
+.empty-state { text-align: center; padding: 60rpx; color: var(--text-light); }

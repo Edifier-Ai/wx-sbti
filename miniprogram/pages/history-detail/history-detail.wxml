@@ -1,0 +1,16 @@
+<view class="page-container" wx:if="{{record}}">
+  <view class="result-header center-flex">
+    <text class="result-name">{{personalityName}}</text>
+    <text class="result-key">{{record.personality}}</text>
+  </view>
+  <doodle-card title="人格描述"><text class="desc-text">{{personalityDesc}}</text></doodle-card>
+  <doodle-card title="15维向量">
+    <view class="dimension-grid">
+      <view class="dimension-item" wx:for="{{dimensionLabels}}" wx:key="index">
+        <text class="dimension-label">{{item}}</text>
+        <text class="dimension-value">{{getLevelLabel(record.dimensionVector[index])}}</text>
+      </view>
+    </view>
+  </doodle-card>
+  <doodle-button variant="outline" bind:tap="retake">重新测一次</doodle-button>
+</view>

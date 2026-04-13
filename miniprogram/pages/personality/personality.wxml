@@ -1,0 +1,12 @@
+<view class="page-container" wx:if="{{personality}}">
+  <view class="personality-header center-flex">
+    <view><text class="p-name">{{personality.name}}</text><text class="p-key">{{key}}</text></view>
+  </view>
+  <doodle-card title="性格描述"><text class="p-desc">{{personality.desc}}</text></doodle-card>
+  <doodle-card title="典型特征" wx:if="{{personality.tags}}">
+    <view class="tags-row">
+      <text class="tag" wx:for="{{personality.tags}}" wx:key="*this">{{item}}</text>
+    </view>
+  </doodle-card>
+  <doodle-button variant="primary" bind:tap="startQuiz" customStyle="margin-top: 40rpx;">测测你是不是这个人格</doodle-button>
+</view>

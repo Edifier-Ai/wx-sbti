@@ -1,0 +1,8 @@
+.result-header { flex-direction: column; margin: 30rpx 0; }
+.result-name { font-size: 80rpx; font-weight: 900; color: var(--accent1); }
+.result-key { font-size: 24rpx; color: var(--text-light); letter-spacing: 4rpx; }
+.desc-text { font-size: 28rpx; line-height: 1.8; color: var(--text); }
+.dimension-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12rpx; }
+.dimension-item { text-align: center; }
+.dimension-label { display: block; font-size: 20rpx; color: var(--text-light); }
+.dimension-value { display: block; font-size: 28rpx; font-weight: 900; color: var(--ink); }

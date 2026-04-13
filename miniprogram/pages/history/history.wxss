@@ -1,0 +1,6 @@
+.history-item { background: #fff; padding: 24rpx; display: flex; justify-content: space-between; align-items: center; margin-bottom: 16rpx; }
+.history-main { display: flex; flex-direction: column; gap: 8rpx; }
+.history-date { font-size: 24rpx; color: var(--text-light); }
+.history-personality { font-size: 30rpx; font-weight: 700; color: var(--ink); }
+.history-arrow { font-size: 40rpx; color: var(--text-light); }
+.empty-state { text-align: center; padding: 80rpx; color: var(--text-light); }

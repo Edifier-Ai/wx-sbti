@@ -1,0 +1,18 @@
+<view class="page-container center-flex">
+  <view class="home-container">
+    <view class="logo-area center-flex">
+      <text class="logo-main doodle-shake">SBTi</text>
+    </view>
+    <text class="logo-subtitle">Silly Big Personality Test</text>
+    <text class="logo-subtitle-cn">傻逼大人格测试</text>
+    <view class="start-btn-wrapper">
+      <doodle-button variant="primary" bind:tap="startQuiz">开始测试</doodle-button>
+    </view>
+    <view class="stats-area" wx:if="{{totalCount > 0}}">
+      <text class="stats-text">已有 {{totalCount}} 人参与了测试</text>
+    </view>
+    <view class="deco deco-1">✦</view>
+    <view class="deco deco-2">~</view>
+    <view class="deco deco-3">✿</view>
+  </view>
+</view>

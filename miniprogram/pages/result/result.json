@@ -1,0 +1,8 @@
+{
+  "usingComponents": {
+    "doodle-button": "/components/doodle-button/doodle-button",
+    "doodle-card": "/components/doodle-card/doodle-card",
+    "radar-chart": "/components/radar-chart/radar-chart"
+  },
+  "navigationBarTitleText": "测试结果"
+}

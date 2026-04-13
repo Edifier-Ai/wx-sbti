@@ -1,0 +1,3 @@
+<view class="doodle-button {{variant}}" style="{{customStyle}}" bindtap="onTap">
+  <slot></slot>
+</view>

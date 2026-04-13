@@ -1,0 +1,34 @@
+<view class="page-container">
+  <view class="user-header center-flex" wx:if="{{userInfo}}">
+    <image class="avatar" src="{{userInfo.avatarUrl || '/images/default-avatar.png'}}" mode="aspectFill" />
+    <view class="user-info">
+      <text class="nickname">{{userInfo.nickName || '匿名玩家'}}</text>
+      <text class="user-desc">测了 {{totalTests}} 次</text>
+    </view>
+  </view>
+  <view class="user-header center-flex" wx:else>
+    <button class="login-btn doodle-border" bindtap="loginWithWeChat">微信授权登录</button>
+  </view>
+  <view class="stats-cards">
+    <view class="stats-card doodle-border center-flex">
+      <view><text class="stats-number">{{totalTests}}</text><text class="stats-label">测试次数</text></view>
+    </view>
+    <view class="stats-card doodle-border center-flex">
+      <view><text class="stats-number">{{topPersonality}}</text><text class="stats-label">最高频人格</text></view>
+    </view>
+  </view>
+  <view class="section-header">
+    <text class="section-title">历史记录</text>
+    <text class="section-more" bindtap="viewAllHistory">查看全部 ›</text>
+  </view>
+  <view class="history-list">
+    <view class="history-item doodle-border" wx:for="{{recentHistory}}" wx:key="_id" bindtap="viewHistoryDetail" data-id="{{item._id}}">
+      <text class="history-date">{{item.date}}</text>
+      <text class="history-result">{{item.personalityName}}</text>
+    </view>
+    <view class="empty-state" wx:if="{{recentHistory.length === 0}}">
+      <text>还没有测试记录</text>
+      <doodle-button variant="primary" bind:tap="startQuiz" customStyle="margin-top: 20rpx;">开始第一次测试</doodle-button>
+    </view>
+  </view>
+</view>

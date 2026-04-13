@@ -1,0 +1,7 @@
+{
+  "usingComponents": {
+    "doodle-button": "/components/doodle-button/doodle-button",
+    "doodle-progress": "/components/doodle-progress/doodle-progress"
+  },
+  "navigationBarTitleText": "SBTi 测试"
+}

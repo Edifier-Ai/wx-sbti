@@ -1,0 +1,8 @@
+<view class="doodle-card" style="{{customStyle}}">
+  <view class="doodle-card__header" wx:if="{{title}}">
+    <text class="doodle-card__title">{{title}}</text>
+  </view>
+  <view class="doodle-card__body">
+    <slot></slot>
+  </view>
+</view>

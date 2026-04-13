@@ -1,0 +1,12 @@
+<view class="page-container">
+  <view class="history-list">
+    <view class="history-item doodle-border" wx:for="{{historyList}}" wx:key="_id" bindtap="viewDetail" data-id="{{item._id}}">
+      <view class="history-main">
+        <text class="history-date">{{item.date}}</text>
+        <text class="history-personality">{{item.personalityName}}</text>
+      </view>
+      <text class="history-arrow">›</text>
+    </view>
+  </view>
+  <view class="empty-state" wx:if="{{historyList.length === 0 && !loading}}"><text>暂无记录</text></view>
+</view>

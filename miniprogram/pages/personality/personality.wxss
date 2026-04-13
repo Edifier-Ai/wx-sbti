@@ -1,0 +1,6 @@
+.personality-header { flex-direction: column; margin: 30rpx 0; }
+.p-name { font-size: 90rpx; font-weight: 900; color: var(--accent1); display: block; }
+.p-key { font-size: 28rpx; color: var(--text-light); letter-spacing: 4rpx; display: block; }
+.p-desc { font-size: 28rpx; line-height: 1.8; color: var(--text); }
+.tags-row { display: flex; flex-wrap: wrap; gap: 12rpx; }
+.tag { background: var(--accent3); border: 2px solid var(--ink); border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px; padding: 8rpx 20rpx; font-size: 24rpx; font-weight: 600; color: var(--ink); }

@@ -1,0 +1,14 @@
+.result-container { width: 100%; padding: 20rpx; }
+.personality-reveal { margin: 40rpx 0; text-align: center; }
+.personality-name { font-size: 100rpx; font-weight: 900; color: var(--accent1); display: block; }
+.personality-key { font-size: 28rpx; color: var(--text-light); letter-spacing: 4rpx; display: block; margin-top: 8rpx; }
+.personality-desc { font-size: 28rpx; line-height: 1.8; color: var(--text); }
+.dimension-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16rpx; }
+.dimension-item { text-align: center; }
+.dimension-label { display: block; font-size: 22rpx; color: var(--text-light); }
+.dimension-value { display: block; font-size: 32rpx; font-weight: 900; margin-top: 4rpx; }
+.dimension-value.level-L { color: var(--accent4); }
+.dimension-value.level-M { color: var(--accent3); }
+.dimension-value.level-H { color: var(--accent1); }
+.action-area { display: flex; flex-direction: column; gap: 20rpx; align-items: center; margin: 40rpx 0; }
+.test-count { display: block; text-align: center; font-size: 24rpx; color: var(--text-light); margin-top: 20rpx; }

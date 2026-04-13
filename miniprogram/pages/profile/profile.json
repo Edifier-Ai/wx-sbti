@@ -1,0 +1,4 @@
+{
+  "usingComponents": { "doodle-button": "/components/doodle-button/doodle-button" },
+  "navigationBarTitleText": "我的"
+}

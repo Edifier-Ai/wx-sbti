@@ -1,0 +1,19 @@
+.doodle-card {
+  background: #fff;
+  border: 3px solid var(--ink);
+  border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+  padding: 24rpx;
+  margin: 16rpx 0;
+  position: relative;
+}
+.doodle-card__header {
+  padding-bottom: 16rpx;
+  border-bottom: 2px dashed var(--accent2);
+  margin-bottom: 16rpx;
+}
+.doodle-card__title {
+  font-size: 36rpx;
+  font-weight: 700;
+  color: var(--ink);
+}
+.doodle-card__body { padding: 8rpx 0; }

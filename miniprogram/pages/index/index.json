@@ -1,0 +1,6 @@
+{
+  "usingComponents": {
+    "doodle-button": "/components/doodle-button/doodle-button"
+  },
+  "navigationBarTitleText": "SBTi"
+}

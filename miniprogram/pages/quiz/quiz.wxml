@@ -1,0 +1,18 @@
+<view class="page-container">
+  <doodle-progress current="{{currentQuestion + 1}}" total="{{questions.length}}" />
+  <view class="question-card" wx:if="{{question}}">
+    <text class="question-text">{{question.text}}</text>
+  </view>
+  <view class="options-area" wx:if="{{question}}">
+    <view class="option-card {{selectedOption === index ? 'selected' : ''}}"
+          wx:for="{{question.options}}" wx:key="index"
+          data-index="{{index}}" bindtap="selectOption">
+      <text class="option-label">{{['A', 'B', 'C'][index]}}</text>
+      <text class="option-text">{{item}}</text>
+      <view class="option-check" wx:if="{{selectedOption === index}}">✓</view>
+    </view>
+  </view>
+  <view class="nav-area">
+    <doodle-button variant="outline" wx:if="{{currentQuestion > 0}}" bind:tap="prevQuestion" customStyle="margin-right: 20rpx;">上一题</doodle-button>
+  </view>
+</view>
